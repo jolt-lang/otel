@@ -7,11 +7,11 @@
  ;; supplies libssl/libcrypto, and naming it makes the OpenSSL requirement
  ;; visible rather than an implicit transitive fact.
  :deps {jolt-lang/http-client {:git/url "https://github.com/jolt-lang/http-client"
-                               :git/tag "v0.1.4"
-                               :git/sha "e0c935e99b92db8e0934867f1cebcf11b3f837a5"}
+                               :git/tag "v0.1.13"
+                               :git/sha "4763b4682002e9233822fccff74b8d295e3c3ad8"}
         jolt-lang/jolt-crypto {:git/url "https://github.com/jolt-lang/crypto"
-                               :git/tag "v0.2.0"
-                               :git/sha "e6981b853adc543120b785a0c29b6d7d6a10f0fe"}
+                               :git/tag "v0.6.0"
+                               :git/sha "98928b65d5a5ed2d643bf5b90e0abf4eeb881b44"}
         org.clojure/tools.logging {:git/url "https://github.com/jolt-lang/logging"
                                    :git/sha "ec6747e55583118d881faf4ab41e68d7e587ce4c"}
         ;; Reading OTLP/JSON (otel.otlp.decode). data.json names
