@@ -13,7 +13,7 @@
                                :git/tag "v0.6.0"
                                :git/sha "98928b65d5a5ed2d643bf5b90e0abf4eeb881b44"}
         org.clojure/tools.logging {:git/url "https://github.com/jolt-lang/logging"
-                                   :git/sha "ec6747e55583118d881faf4ab41e68d7e587ce4c"}
+                                   :git/sha "35b73131991336d6d008078016f2f87497fa713d"}
         ;; Reading OTLP/JSON (otel.otlp.decode). data.json names
         ;; java.time.format.DateTimeFormatter as it loads, which jolt core does not
         ;; carry; jolt-lang/time provides it.
