@@ -21,8 +21,8 @@
                                :git/tag "v2.5.2"
                                :git/sha "1fce9070ee851f49a6c4ce6e1c0bb0db4d7594a0"}
         io.github.jolt-lang/time {:git/url "https://github.com/jolt-lang/time"
-                                  :git/tag "v0.0.23"
-                                  :git/sha "1b74f7794a5c25d678d40da0000f947ba7b61fdb"}}
+                                  :git/tag "v0.0.24"
+                                  :git/sha "0bbbbe640ef3694859d9c569da0decf6290738df"}}
 
  :aliases {:test {:extra-paths ["test"]}}
 
