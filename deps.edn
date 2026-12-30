@@ -7,8 +7,8 @@
  ;; supplies libssl/libcrypto, and naming it makes the OpenSSL requirement
  ;; visible rather than an implicit transitive fact.
  :deps {jolt-lang/http-client {:git/url "https://github.com/jolt-lang/http-client"
-                               :git/tag "v0.1.14"
-                               :git/sha "20b5d25c265094f380f31c32f8d69c742fe5cc46"}
+                               :git/tag "v0.1.15"
+                               :git/sha "8c87f258153581d0e98bf556b0b2e091eae0339e"}
         jolt-lang/jolt-crypto {:git/url "https://github.com/jolt-lang/crypto"
                                :git/tag "v0.7.0"
                                :git/sha "b34b9537c37b84a3292551954491651957350cd6"}
